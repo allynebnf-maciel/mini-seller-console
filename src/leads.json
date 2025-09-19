@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "company": "TechCorp",
+    "email": "alice@techcorp.com",
+    "source": "Web",
+    "score": 85,
+    "status": "New"
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "company": "BizInc",
+    "email": "bob@bizinc.com",
+    "source": "Referral",
+    "score": 70,
+    "status": "Contacted"
+  }
+]
